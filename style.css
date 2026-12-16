@@ -1,0 +1,195 @@
+
+
+.h1 {
+   border-color: rgb(228, 226, 226);
+   display: flex;
+   top: 0;
+   left: 0;
+   height: 30px;
+   background-color: white;
+   border: 2px solid #eeecec;
+   padding: 10px;
+   border-radius: 20px;
+   box-shadow: 1px 2px 1px rgb(189, 188, 188);
+   margin-left: 5px;
+   align-items: right;
+   position: relative;
+
+}
+body{
+  background-color: rgb(223, 221, 221);
+}
+
+ header {
+      display: flex;
+      align-items: center;
+      height: 73px;
+      flex: none;
+      padding: 0 22px 0 23px
+    }
+
+.mirality {
+   cursor: pointer;
+   width: 50px;
+      height: 41px;
+      border-radius: 7px;
+      background: #0f1a1c;
+      color: #cfd8d8;
+      display: grid;
+      place-items: center;
+      font-size: 7px;
+      margin-right: auto
+}
+
+.disconnected {
+    color: rgb(100, 98, 98);
+    border-radius: 20px;
+    margin-right: 20px;
+    cursor: pointer;
+    border: 1px solid rgb(231, 229, 229);
+}
+
+.theme{
+    border-radius: 10px;
+    cursor: pointer;
+    border: 1px solid rgb(182, 180, 180);
+    margin-right: 20px;
+}
+
+.login {
+    background-color: white;
+    border: 0;
+    cursor: pointer;
+    color: grey;
+    margin-right: 20px;
+}
+
+.signup {
+    background-color: white;
+    border: 0;
+    border-radius: 7px;
+    cursor: pointer;
+    background-color: rgb(10, 202, 177);
+    color: white;
+    padding-left: 10px;
+    padding-right: 10px;
+    padding-top: 5px;
+    padding-bottom: 5px;
+
+    
+}
+.foot {
+      font: monospace;
+      padding: 16px 22px;
+      border-top: 1px solid rgb(173, 170, 170);
+    }
+
+
+.content {
+      flex: 1;
+      overflow: auto;
+      padding: 48px 38px 0 27px;
+      scrollbar-width: thin;
+      scrollbar-color:  transparent
+    }
+
+    .card {
+      background: white;
+      border: 1px solid rgb(201, 199, 199);
+      border-radius: 18px;
+      padding: 23px
+    }
+     .grid {
+      display: grid;
+      grid-template-columns: repeat(3, 1fr);
+      gap: 10px;
+      margin: 29px 0 28px;
+      
+    }
+.h2 {
+    background-color: white;
+    border: 0;
+    border-radius: 10px;
+    margin-top: 90px;
+    width: 95%;
+    margin-left: 20px;    
+}
+.robot{
+ margin-top: 20px;
+ margin-left: 10px;
+ padding: 10px;
+ border-radius: 5px;
+ border: 1px solid rgb(182, 180, 180);
+
+}
+
+
+ main {
+      display: flex;
+      flex-direction: column;
+      min-width: 0;
+      min-height: 0
+    }
+
+
+
+aside {
+      display: flex;
+      flex-direction: column;
+      min-height: 0
+    }
+
+
+     .nav-title {
+      font: 13px , monospace;
+      letter-spacing: .18em;
+      color: rgb(117, 115, 115);
+      padding: 19px 22px;
+      border-bottom: 1px solid rgb(192, 190, 190);
+    }
+
+    nav {
+      flex: 1;
+      overflow: auto;
+      padding: 18px 14px
+    }
+
+    nav a {
+      display: flex;
+      align-items: center;
+      gap: 14px;
+      height: 45.5px;
+      margin-bottom: 5px;
+      padding: 0 14px;
+      border-radius: 10px;
+      color: black;
+      font-weight: 500
+    }
+
+.box {
+      background: white;
+      border: 1px solid rgb(212, 209, 209);
+      border-radius: 18px;
+      box-shadow: 0 2px 6px rgba(15, 30, 40, .07)
+    }
+    .app {
+      display: grid;
+      grid-template-columns: 284px 1fr;
+      gap: 19px;
+      height: 100vh;
+      padding: 19px 17px 19px 17px
+    }
+
+     .empty {
+      display: grid;
+      place-items: center;
+      text-align: center;
+      height: 110px;
+      padding: 0 24px;
+      background: rgb(224, 224, 224);
+      border: 1px solid rgb(218, 214, 214);
+      border-radius: 12px;
+      color: rgb(65, 63, 63);
+      font-size: 14px;
+      line-height: fit-content;
+    }
